@@ -1,0 +1,8 @@
+{
+  "name": "AI Job Displacement & Savings Erosion India",
+  "description": "An interactive labor economics dashboard modeling the impact of artificial intelligence on wages, household savings contraction, and credit leverage in India (2019-2026).",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

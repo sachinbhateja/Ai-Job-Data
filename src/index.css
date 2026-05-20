@@ -1,0 +1,67 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap');
+
+@theme {
+  --font-sans: "Inter", "Helvetica Neue", sans-serif;
+  --font-serif: "Georgia", "Playfair Display", serif;
+  --font-mono: "JetBrains Mono", "Courier New", Courier, monospace;
+}
+
+body {
+  background-color: #E4E3E0;
+  color: #141414;
+}
+
+/* Custom typographic styles for the data grid */
+.data-grid {
+  border-top: 1px solid #141414;
+  border-left: 1px solid #141414;
+}
+
+.grid-cell {
+  border-right: 1px solid #141414;
+  border-bottom: 1px solid #141414;
+  padding: 0.5rem 0.75rem;
+}
+
+.col-header {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 11px;
+  opacity: 0.8;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #141414;
+}
+
+.risk-tag {
+  font-size: 10px;
+  padding: 2px 6px;
+  border: 1px solid #141414;
+  border-radius: 2px;
+  font-weight: bold;
+  text-transform: uppercase;
+  display: inline-block;
+  text-align: center;
+}
+
+.v-extreme {
+  background: #ff4400;
+  color: white;
+}
+
+.v-high {
+  background: #ffbb00;
+  color: black;
+}
+
+.v-medium {
+  background: transparent;
+  border-style: dashed;
+  color: #141414;
+}
+
+.v-low {
+  background: #00aa00;
+  color: white;
+}
